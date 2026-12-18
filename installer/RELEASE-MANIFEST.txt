@@ -1,0 +1,6 @@
+Source: https://github.com/stablyai/orca/releases/tag/v1.4.312 (latest.yml of that release)
+version: 1.4.312
+file: orca-windows-setup.exe
+size: 221416152
+sha512 (base64): YdspiqqjyFOm118dpYxHS/Tqvr41KuqBr0nENzrsPd0oQ5bLhrZe51iG567MzMNoZe7jYesY6cGZvgpjj2CpKA==
+releaseDate: 2026-12-16T13:29:15.428Z
